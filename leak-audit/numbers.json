@@ -1,0 +1,150 @@
+{
+ "rows": 649,
+ "features": 30,
+ "train_rows": 455,
+ "test_rows": 194,
+ "label_rate_train": 0.843956043956044,
+ "label_rate_test": 0.8505154639175257,
+ "duplicate_share": 0.0,
+ "feature_auc": [
+  {
+   "feature": "G2",
+   "auc": 0.9611566484517304
+  },
+  {
+   "feature": "G1",
+   "auc": 0.9470856102003643
+  },
+  {
+   "feature": "failures",
+   "auc": 0.7009380692167577
+  },
+  {
+   "feature": "school",
+   "auc": 0.6961020036429872
+  },
+  {
+   "feature": "higher",
+   "auc": 0.6322131147540984
+  },
+  {
+   "feature": "studytime",
+   "auc": 0.6272131147540984
+  },
+  {
+   "feature": "Fedu",
+   "auc": 0.6206648451730419
+  },
+  {
+   "feature": "Medu",
+   "auc": 0.6145446265938069
+  },
+  {
+   "feature": "reason",
+   "auc": 0.6042622950819672
+  },
+  {
+   "feature": "Walc",
+   "auc": 0.5868306010928962
+  },
+  {
+   "feature": "age",
+   "auc": 0.5846174863387978
+  },
+  {
+   "feature": "address",
+   "auc": 0.580655737704918
+  },
+  {
+   "feature": "Mjob",
+   "auc": 0.5785336976320583
+  },
+  {
+   "feature": "Dalc",
+   "auc": 0.573224043715847
+  },
+  {
+   "feature": "freetime",
+   "auc": 0.5728597449908925
+  },
+  {
+   "feature": "goout",
+   "auc": 0.5552459016393443
+  },
+  {
+   "feature": "romantic",
+   "auc": 0.5542258652094718
+  },
+  {
+   "feature": "sex",
+   "auc": 0.5532786885245902
+  },
+  {
+   "feature": "absences",
+   "auc": 0.5519216757741348
+  },
+  {
+   "feature": "internet",
+   "auc": 0.5516211293260473
+  },
+  {
+   "feature": "traveltime",
+   "auc": 0.5390346083788706
+  },
+  {
+   "feature": "Fjob",
+   "auc": 0.5350637522768671
+  },
+  {
+   "feature": "famsize",
+   "auc": 0.5330054644808743
+  },
+  {
+   "feature": "activities",
+   "auc": 0.5327231329690346
+  },
+  {
+   "feature": "famsup",
+   "auc": 0.5255646630236794
+  },
+  {
+   "feature": "guardian",
+   "auc": 0.5223497267759563
+  },
+  {
+   "feature": "paid",
+   "auc": 0.5176775956284153
+  },
+  {
+   "feature": "health",
+   "auc": 0.5154098360655738
+  },
+  {
+   "feature": "schoolsup",
+   "auc": 0.5146448087431694
+  },
+  {
+   "feature": "nursery",
+   "auc": 0.5042714025500911
+  }
+ ],
+ "findings": [
+  {
+   "kind": "target_leak",
+   "severity": "high",
+   "feature": "G2",
+   "text": "'G2' alone separates the classes with AUC 0.961. Check that it is known at prediction time and is not built from the label."
+  }
+ ],
+ "drift_flagged": [],
+ "accuracy_all": 0.8969072164948454,
+ "accuracy_without_flagged": 0.8865979381443299,
+ "accuracy_without_both_grades": 0.845360824742268,
+ "knn_all": 0.865979381443299,
+ "knn_without_copies": 0.865979381443299,
+ "copied_rows": 0,
+ "dropped_columns": [
+  "Pstatus",
+  "famrel"
+ ]
+}

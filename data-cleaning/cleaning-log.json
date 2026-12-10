@@ -1,0 +1,39 @@
+{
+ "input_rows": 17880,
+ "input_columns": 18,
+ "blank_before": {
+  "location": 346,
+  "department": 11547,
+  "salary_range": 15012,
+  "company_profile": 3308,
+  "requirements": 2694,
+  "benefits": 7206,
+  "employment_type": 3471,
+  "required_experience": 7050,
+  "required_education": 8105,
+  "industry": 4903,
+  "function": 6455
+ },
+ "exact_duplicates_removed": 1814,
+ "near_duplicates_removed": 317,
+ "rows_after_dedup": 15749,
+ "salary_range_filled": 2689,
+ "salary_range_parsed": 2664,
+ "salary_range_unparsed": 25,
+ "salary_range_unparsed_examples": [
+  "10-Nov",
+  "10-Oct",
+  "11-Dec",
+  "11-Nov",
+  "2-Apr",
+  "2-Jun",
+  "3-Apr",
+  "4-Apr"
+ ],
+ "descriptions_under_80_chars": 83,
+ "shortest_description_chars": 3,
+ "rows_with_any_missing_field": 15028,
+ "rows": 15749,
+ "fraudulent_rows": 708,
+ "fraud_rate_percent": 4.5
+}
